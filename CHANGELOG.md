@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- 20 plugin READMEs gain an Install section with the two lines that install the plugin: `/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code` and `/plugin install <name>@libre-mlops`. The README of `libre-mlops-hooks` already had its install line.
+
+### Fixed
+- CONTRIBUTING.md, the comment at the top of `scripts/check.sh` and the `verify-libre-mlops` skill no longer point at a hosted CI workflow that was removed. `bash scripts/check.sh` is the check to run before a pull request.
+- The Domain column of the README plugin tables no longer names tools and topics that a plugin does not cover. Removed from 7 cells: Argo Workflows (`data-pipelines`), LakeFS and data contracts (`data-versioning`), TF and accelerate (`model-training`), Comet (`experiment-tracking`), SageMaker and Vertex AI (`model-deployment`), Milvus (`vector-databases`), offline eval, online eval, A/B testing and evaluation harnesses (`model-evaluation`).
+- Five code blocks fenced as shell in `distributed-training`, `mlflow-integration` and `model-deployment` held Python lines. Each is now split into separate shell and Python blocks, and no code line changed.
+
 ## [1.1.0] - 2026-09-30
 
 ### Added
