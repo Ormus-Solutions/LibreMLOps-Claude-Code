@@ -148,7 +148,9 @@ dcgmi dmon -e 1001,1002,1003,1004
 
 # Check NCCL communication stats
 NCCL_DEBUG=INFO NCCL_DEBUG_SUBSYS=COLL torchrun --nproc_per_node=4 train.py 2>&1 | grep "NCCL"
+```
 
+```python
 # Profile with torch.profiler
 import torch.profiler
 with torch.profiler.profile(
@@ -183,7 +185,9 @@ dist.init_process_group('nccl')
 print(f'Rank {dist.get_rank()} of {dist.get_world_size()}: OK')
 dist.destroy_process_group()
 "
+```
 
+```python
 # Check if all ranks are alive
 dist.barrier()  # all ranks must reach this; hangs if any rank is dead
 ```

@@ -166,7 +166,9 @@ docker run --gpus all \
 
 # Check model status
 curl http://localhost:8000/v2/models/sentiment_onnx/ready
+```
 
+```python
 # Python client
 import tritonclient.http as httpclient
 import numpy as np
