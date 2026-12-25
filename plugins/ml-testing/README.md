@@ -2,6 +2,13 @@
 
 Pytest patterns, data quality tests (Great Expectations, Pandera), behavioral testing (CheckList), and performance regression CI gates.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install ml-testing@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers the ML testing pyramid: data quality tests (schema, nulls, distributions, leakage checks), model unit tests (transform correctness, output shapes), behavioral tests (MFT, invariance, directional expectation), and performance regression gates that fail CI when model quality drops. Uses pytest, Pandera, Great Expectations, Deepchecks, and Evidently.

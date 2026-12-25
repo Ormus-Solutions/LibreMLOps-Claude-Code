@@ -2,6 +2,13 @@
 
 Annotation pipeline management, label quality assurance, and weak supervision for ML datasets.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install data-labeling@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers the full annotation lifecycle: schema design, platform integration (Label Studio, Scale AI, Labelbox, CVAT), inter-annotator agreement measurement, active learning for efficient labeling, and weak supervision via Snorkel. The primary goal is maximizing label quality per annotation dollar.

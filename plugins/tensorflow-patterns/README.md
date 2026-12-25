@@ -2,6 +2,13 @@
 
 Keras functional API with multi-input models, tf.data pipeline with correct map/cache/shuffle/batch/prefetch ordering, custom layers and focal loss, SavedModel export with serving signatures, TFLite PTQ/QAT quantization, and TFX pipeline components.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install tensorflow-patterns@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers production TensorFlow: Keras functional API with numeric + categorical embedding inputs, tf.data pipeline construction in the correct performance order, TFRecord parsing with parallel interleave, custom Keras Layer/Loss/Metric subclasses with proper build/call/get_config, SavedModel export with tf.function serving signatures for TF Serving REST API, post-training quantization (float16 and int8 with calibration) and quantization-aware training (QAT) for TFLite edge deployment, and TFX Transform component for train/serve consistency.

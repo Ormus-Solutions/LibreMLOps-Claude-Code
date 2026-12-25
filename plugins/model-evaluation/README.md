@@ -2,6 +2,13 @@
 
 Classification metrics (MCC, AUC-PR, calibration), fairness (Fairlearn, AI Fairness 360), sliced evaluation, LLM evaluation (BERTScore, RAGAS), and statistical comparison.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install model-evaluation@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers comprehensive model evaluation beyond accuracy: all sklearn classification metrics with bootstrap confidence intervals, probability calibration analysis and correction, sliced evaluation by subgroup to find systematic failures, fairness metrics (demographic parity, equalized odds), LLM output quality with BLEU/ROUGE/BERTScore/RAGAS, and statistical comparison between model versions.

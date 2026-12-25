@@ -2,6 +2,13 @@
 
 Custom Dataset/DataLoader with weighted sampling, nn.Module design with proper initialization, model surgery for fine-tuning, custom autograd functions, and torch.profiler bottleneck analysis.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install pytorch-patterns@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers production PyTorch: custom Dataset classes with albumentations transforms, efficient DataLoader configuration (pin_memory, persistent_workers, prefetch_factor), WeightedRandomSampler for class imbalance, nn.Module with proper weight initialization and buffer registration, ResNet/ViT model surgery for fine-tuning (freeze backbone, replace head, progressive unfreeze), custom torch.autograd.Function with correct backward passes, and torch.profiler for identifying whether bottlenecks are in data loading, forward pass, or backward pass.

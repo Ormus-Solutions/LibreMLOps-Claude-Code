@@ -2,6 +2,13 @@
 
 > Retrieval-augmented generation systems — chunking, embedding, retrieval, reranking, generation, evaluation. The patterns that separate "RAG demo" from "RAG that doesn't hallucinate in production."
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install rag-architecture@libre-mlops
+```
+
 ## Contents
 
 - **Agent**: `rag-engineer` — designs RAG systems end-to-end with eval-driven iteration

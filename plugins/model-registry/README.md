@@ -2,6 +2,13 @@
 
 Model versioning, staging gates, champion/challenger promotion, model cards, and webhook-driven CI/CD with MLflow Registry, W&B Artifacts, and Hugging Face Hub.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install model-registry@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers the full model governance lifecycle: registering model artifacts with inferred signatures and dataset lineage, transitioning through Staging → Production with automated evaluation gates, semantic aliases (champion/challenger) decoupled from numeric versions, model card generation per HuggingFace/Google standard, bootstrap CI comparison between champion and challenger, webhook-driven CI promotion pipelines, and safe retirement with audit trail preservation.

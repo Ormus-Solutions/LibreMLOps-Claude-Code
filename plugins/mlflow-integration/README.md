@@ -2,6 +2,13 @@
 
 MLflow tracking server setup, model registry with stage transitions, MLproject files, custom Python function flavors, and model serving.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install mlflow-integration@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers the full MLflow operational stack: production server setup (PostgreSQL + S3), model signature and input example logging, registry stage transitions with evaluation gates, model aliases, MLproject for reproducible pipeline execution, custom pyfunc flavor for non-standard models, webhook automation for CI/CD triggers, and deployment to REST endpoints, Docker, and SageMaker.
