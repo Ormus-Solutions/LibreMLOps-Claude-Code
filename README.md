@@ -31,8 +31,8 @@ Twenty plugins covering the full ML lifecycle plus the LLMOps layer the 2024-202
 
 | Plugin | Domain | Command |
 |---|---|---|
-| data-pipelines | Airflow, Dagster, Prefect, Argo Workflows | `/ml-pipeline` |
-| data-versioning | DVC, LakeFS, data contracts | `/data-version` |
+| data-pipelines | Airflow, Dagster, Prefect | `/ml-pipeline` |
+| data-versioning | DVC, Delta Lake, lineage | `/data-version` |
 | data-labeling | Label Studio, Prodigy, weak supervision | `/label-data` |
 | feature-engineering | Feast, Tecton, feature store patterns | `/features` |
 
@@ -40,10 +40,10 @@ Twenty plugins covering the full ML lifecycle plus the LLMOps layer the 2024-202
 
 | Plugin | Domain | Command |
 |---|---|---|
-| model-training | PyTorch + TF training loops, lightning, accelerate | `/train-model` |
+| model-training | PyTorch training loops, Lightning, Hugging Face Trainer | `/train-model` |
 | distributed-training | DDP, FSDP, DeepSpeed, multi-GPU + multi-node | `/dist-train` |
 | gpu-optimization | Memory profiling, mixed precision, FlashAttention, model parallelism | `/gpu-optimize` |
-| experiment-tracking | MLflow, W&B, Neptune, Comet | `/track-experiment` |
+| experiment-tracking | MLflow, W&B, Neptune | `/track-experiment` |
 | llm-fine-tuning | LoRA, QLoRA, full fine-tuning, RLHF, DPO | `/fine-tune` |
 
 ### Registry + deployment
@@ -51,18 +51,18 @@ Twenty plugins covering the full ML lifecycle plus the LLMOps layer the 2024-202
 | Plugin | Domain | Command |
 |---|---|---|
 | model-registry | MLflow Registry, model versioning, lineage | `/model-registry` |
-| model-deployment | KServe, BentoML, Triton, SageMaker, Vertex AI | `/deploy-model` |
+| model-deployment | KServe, BentoML, Triton | `/deploy-model` |
 | **rag-architecture** ⭐ | Retrieval-augmented generation systems, chunking, embedding, reranking, eval | `/rag` |
 | pytorch-patterns | Idiomatic PyTorch for production | `/pytorch` |
 | tensorflow-patterns | TF Keras for production, TFX | `/tensorflow` |
-| vector-databases | Pinecone, Weaviate, Qdrant, pgvector, Milvus | `/vectordb` |
+| vector-databases | Pinecone, Weaviate, Qdrant, pgvector | `/vectordb` |
 
 ### Operations + monitoring
 
 | Plugin | Domain | Command |
 |---|---|---|
 | model-monitoring | Drift detection (data drift + concept drift), latency, quality SLOs | `/monitor-model` |
-| model-evaluation | Offline eval, online eval, A/B testing, evaluation harnesses | `/evaluate-model` |
+| model-evaluation | Metrics with confidence intervals, calibration, fairness, sliced evaluation, LLM evaluation | `/evaluate-model` |
 | ml-testing | Unit tests for ML, integration tests, regression suites | `/ml-test` |
 | mlflow-integration | MLflow end-to-end | `/mlflow` |
 | prompt-engineering | Structured prompting, few-shot, chain-of-thought, eval-driven prompting | `/prompt-eng` |
