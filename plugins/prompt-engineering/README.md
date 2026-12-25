@@ -2,6 +2,13 @@
 
 Chain-of-thought, few-shot design, ReAct agents, structured output with Pydantic+instructor, prompt injection defense, DSPy optimization, and Git-tracked prompt versioning.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install prompt-engineering@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers systematic prompt engineering from baseline through production: zero-shot vs few-shot selection, chain-of-thought (Wei et al. 2022) with XML-delimited reasoning, ReAct (Yao et al. 2022) tool-use agents, structured output enforcement with instructor + Pydantic models, prompt injection sanitization and role isolation, DSPy BootstrapFewShot for automated few-shot selection, and a YAML-based prompt registry for versioning and A/B testing.

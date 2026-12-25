@@ -2,6 +2,13 @@
 
 CUDA memory management, torch.compile, Nsight profiling, Flash Attention, and model quantization (GPTQ, AWQ, bitsandbytes).
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install gpu-optimization@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers the systematic process of GPU optimization: profiling with torch.profiler and NVIDIA Nsight to find bottlenecks, applying torch.compile for kernel fusion, using mixed precision (BF16/FP16), computing GPU memory budgets, implementing gradient checkpointing, and quantizing models with bitsandbytes/GPTQ/AWQ for inference or QLoRA training.

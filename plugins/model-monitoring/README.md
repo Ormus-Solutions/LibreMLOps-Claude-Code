@@ -2,6 +2,13 @@
 
 Data drift detection (PSI, KS, Wasserstein), concept drift, performance estimation without ground truth (NannyML CBPE), Evidently reports, Prometheus alerting, and alert fatigue management.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install model-monitoring@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers production ML health monitoring: PSI/KS/Wasserstein drift computation across numeric and categorical features, Evidently automated drift TestSuites for CI gates, NannyML CBPE for estimating model performance before labels arrive, whylogs distribution sketching for WhyLabs integration, Prometheus metrics instrumentation for Grafana dashboards, and Alertmanager routing rules that avoid on-call fatigue.

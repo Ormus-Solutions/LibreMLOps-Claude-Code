@@ -2,6 +2,13 @@
 
 Multi-GPU and multi-node training with PyTorch DDP, FSDP, DeepSpeed ZeRO, and Megatron-LM.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install distributed-training@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers the full distributed training stack: data parallel training (DDP), memory-efficient sharded training (FSDP, DeepSpeed ZeRO), model parallelism (Megatron-LM), NCCL communication backends, mixed precision (BF16/FP16), and gradient checkpointing. Provides launch configurations for torchrun and SLURM.

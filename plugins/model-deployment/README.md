@@ -2,6 +2,13 @@
 
 Model serving with BentoML, TorchServe, Triton Inference Server, FastAPI, ONNX export, and Kubernetes deployment.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install model-deployment@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers the full model deployment lifecycle: ONNX export and validation, FastAPI production serving (model-at-startup, health checks, Prometheus metrics), Triton model repository layout and config.pbtxt, dynamic batching configuration, containerization with Docker, Kubernetes deployment with HPA and resource limits, and canary traffic splitting with Istio.

@@ -2,6 +2,13 @@
 
 ML experiment organization, hyperparameter logging, and search with MLflow, W&B, Neptune, and Optuna.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install experiment-tracking@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers the discipline of making ML experiments reproducible and comparable: experiment/run/artifact hierarchy in MLflow, autologging vs manual logging tradeoffs, W&B sweeps for Bayesian hyperparameter search, Optuna integration, experiment comparison queries, and team tagging strategy for large-scale experiment management.

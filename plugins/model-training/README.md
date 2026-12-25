@@ -2,6 +2,13 @@
 
 PyTorch Lightning LightningModule, HuggingFace Trainer, LR scheduling (cosine warmup), gradient clipping, checkpoint resume, early stopping, and profiling.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install model-training@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers the full training engineering lifecycle: structured LightningModule with torchmetrics integration, HuggingFace Trainer with custom compute_metrics, cosine warmup LR scheduling, LR finder for optimal initial rate selection, gradient norm monitoring and clipping, atomic checkpoint writes with full optimizer state, early stopping with min_delta to avoid noise-driven stops, and torch.profiler integration to find CPU/GPU bottlenecks.

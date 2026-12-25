@@ -2,6 +2,13 @@
 
 LoRA, QLoRA, instruction tuning, DPO alignment, and LLM evaluation with PEFT, trl, and lm-evaluation-harness.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install llm-fine-tuning@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers the complete LLM fine-tuning workflow: LoRA rank/alpha selection, QLoRA 4-bit setup with bitsandbytes, instruction dataset formatting (Alpaca, ChatML, ShareGPT), correct label masking for causal LM training, DPO vs PPO alignment tradeoffs, trl SFTTrainer configuration, adapter merging for deployment, and evaluation with lm-evaluation-harness benchmarks.

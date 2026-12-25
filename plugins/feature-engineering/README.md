@@ -2,6 +2,13 @@
 
 Feature stores (Feast, Tecton, Hopsworks), transformation pipelines, selection, time-series features, and drift monitoring.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install feature-engineering@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers the full feature engineering lifecycle: designing feature views and entity schemas for Feast/Hopsworks, implementing sklearn Pipeline and ColumnTransformer for leakage-free transforms, computing time-series lag/rolling/cyclical features, selecting features with SHAP or RFECV, encoding high-cardinality categoricals, and monitoring feature drift with PSI and KS tests.

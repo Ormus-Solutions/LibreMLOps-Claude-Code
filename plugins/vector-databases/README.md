@@ -2,6 +2,13 @@
 
 HNSW/IVF-PQ index configuration, pgvector, Pinecone, Qdrant, Weaviate, and FAISS with tenant namespace isolation, metadata filtering, embedding drift detection, and reindexing pipelines.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install vector-databases@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers production vector storage: HNSW parameter tuning (M, ef_construction, ef_search) for recall targets, IVF-PQ for billion-scale compressed indexing, pgvector with ivfflat and hnsw index types and SQL-integrated queries, Pinecone serverless with namespace isolation per tenant, Qdrant with named vectors and scalar quantization, FAISS for offline batch indexing with recall benchmarking, embedding drift detection with KS test and centroid similarity, and atomic reindexing pipelines for embedding model migration.

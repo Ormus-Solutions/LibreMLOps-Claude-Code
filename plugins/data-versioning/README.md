@@ -2,6 +2,13 @@
 
 Reproducible data management with DVC, Delta Lake, data lineage (OpenLineage/Marquez), and dataset cards.
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install data-versioning@libre-mlops
+```
+
 ## What This Plugin Does
 
 Establishes the discipline of treating data as a first-class versioned artifact. Every training run should be reproducible from a Git commit hash alone — this plugin provides the patterns to achieve that. Covers DVC workflow, pipeline.yaml for reproducible pipelines, Delta Lake time travel, OpenLineage event emission, and versioned train/val/test splits.

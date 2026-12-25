@@ -2,6 +2,13 @@
 
 Batch and streaming ML data pipelines using Apache Beam, Spark, dbt, and orchestrators (Airflow/Prefect/Dagster).
 
+## Install
+
+```
+/plugin marketplace add HermeticOrmus/LibreMLOps-Claude-Code
+/plugin install data-pipelines@libre-mlops
+```
+
 ## What This Plugin Does
 
 Covers ML data engineering from source to feature store: pipeline design, transform implementation (Beam DoFn, Spark DataFrame, dbt models), orchestration, data validation with Great Expectations, and backfill strategies. The core discipline is building pipelines that fail loudly, run idempotently, and produce point-in-time correct features.
