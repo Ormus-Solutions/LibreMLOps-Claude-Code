@@ -30,10 +30,15 @@ mlflow server \
 # 3. Configure clients
 export MLFLOW_TRACKING_URI=http://mlflow-server:5000
 export AWS_DEFAULT_REGION=us-east-1
+```
+
+```python
 # OR in Python:
 import mlflow
 mlflow.set_tracking_uri("http://mlflow-server:5000")
+```
 
+```bash
 # Docker deployment
 # docker run -p 5000:5000 \
 #   -e AWS_ACCESS_KEY_ID=$AWS_ACCESS_KEY_ID \

@@ -98,7 +98,9 @@ curl http://localhost:5001/invocations \
 mlflow models build-docker \
   --model-uri "models:/sentiment-bert/Production" \
   --name sentiment-bert:latest
+```
 
+```python
 # Deploy to SageMaker
 import mlflow.sagemaker
 mlflow.sagemaker.deploy(
